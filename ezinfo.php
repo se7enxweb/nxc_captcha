@@ -10,7 +10,8 @@ class nxc_captchaInfo {
 	public static function info() {
 		return array(
 			'Name'      => 'NXC Captcha',
-			'Version'   => '1.0',
+			'Version'   => '1.1',
+			'Official status'   => 'Community Project',
 			'Author'    => 'SD / NXC International SA',
 			'Copyright' => 'Copyright &copy; 2011 <a href="http://nxc.no" target="blank">NXC Consulting</a>'
 		);
